@@ -25,3 +25,8 @@
 ## Instalación Local (Opcional)
 1. **Backend:** Copiar `backend/.env.example` a `backend/.env`, configurar las credenciales de PostgreSQL y ejecutar `composer install` y `php artisan serve`.
 2. **Frontend:** Entrar a `frontend/`, ejecutar `npm install` y `npm run dev`.
+
+3. ## Documentación y Presentación
+* **Informe Técnico Completo (PDF):** [Ver Documentación PDF](./documentacion/Informe%20Consejo%20Proyecto%20Final%20-%20via%20Web.pdf)
+* **Diapositivas de Defensa (PPTX):** [Descargar Diapositivas](./documentacion/Presentacion_Consejo_Facultativo_FICCT_con_guion.pptx)
+
