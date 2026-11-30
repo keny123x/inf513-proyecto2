@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --bg-fondo: #f8fafc;
+  --bg-tarjeta: #ffffff;
+  --texto-principal: #0f172a;
+  --color-primario: #1e3a8a;
+  --fuente-base: 16px;
+}
+
+.tema-ninos {
+  --bg-fondo: #fefce8;
+  --bg-tarjeta: #ffffff;
+  --color-primario: #ea580c;
+  font-family: 'Comic Sans MS', 'Trebuchet MS', sans-serif;
+}
+
+.tema-jovenes {
+  --bg-fondo: #eef2ff;
+  --bg-tarjeta: #ffffff;
+  --color-primario: #4f46e5;
+}
+
+.tema-adultos {
+  --bg-fondo: #f8fafc;
+  --bg-tarjeta: #ffffff;
+  --color-primario: #1e3a8a;
+}
+
+.modo-oscuro {
+  --bg-fondo: #0f172a;
+  --bg-tarjeta: #1e293b;
+  --texto-principal: #f1f5f9;
+}
+
+.alto-contraste {
+  filter: contrast(1.35);
+}
+
+html {
+  font-size: var(--fuente-base);
+}
+
+body {
+  background-color: var(--bg-fondo);
+  color: var(--texto-principal);
+}
